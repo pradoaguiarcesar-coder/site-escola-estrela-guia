@@ -17,7 +17,7 @@
   var msg=inicio+' ('+pagina+') e quero agendar uma visita.';
   function aplicar(){
     var l=document.querySelectorAll('a[href*="wa.me/"]');
-    for(var i=0;i<l.length;i++){var h=l[i].getAttribute('href').split('?')[0];l[i].setAttribute('href',h+'?text='+encodeURIComponent(msg));}
+    for(var i=0;i<l.length;i++){var h=l[i].getAttribute('href').split('?')[0];var p=l[i].getAttribute('data-pedido');var m=p?(inicio+' ('+pagina+') e '+p+'.'):msg;l[i].setAttribute('href',h+'?text='+encodeURIComponent(m));}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',aplicar);else aplicar();
 })();
