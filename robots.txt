@@ -1,4 +1,26 @@
 User-agent: *
 Allow: /
 
+# Robôs de busca e de respostas de IA: acesso liberado
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
 Sitemap: https://www.escolanovaestrelaguia.com.br/sitemap.xml
